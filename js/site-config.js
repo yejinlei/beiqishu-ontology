@@ -20,13 +20,18 @@ window.SITE = {
     [
       "juan",
       "卷"
+    ],
+    [
+      "zh_extra",
+      "白话附编"
     ]
   ],
   "chapterWord": "篇",
-  "catalogTitle": "共 89 篇目录",
+  "catalogTitle": "共 8 卷 · 白话附编 81 篇",
   "readerTabLabel": "篇",
+  "zhExtra": 81,
   "seriesTitle": "二十四史深度本体论",
-  "totalChapters": 89,
+  "totalChapters": 8,
   "totalVolumes": 50,
   "heroMetaBase": "6 轴 × 7 层正交本体",
   "bodyNote": "北齐一朝实录与家传参纂而成。",
